@@ -1,0 +1,180 @@
+@startuml Vietnamese NLU Service Deployment Diagram
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam node {
+    BackgroundColor #E8F4FD
+    BorderColor #1E88E5
+}
+skinparam component {
+    BackgroundColor #E8F5E8
+    BorderColor #4CAF50
+}
+skinparam database {
+    BackgroundColor #FFF3E0
+    BorderColor #FF9800
+}
+
+title Vietnamese NLU Service - Deployment Architecture
+
+cloud "Internet" {
+    [Web Browser] as browser
+    [Mobile App] as mobile
+    [API Client] as client
+}
+
+node "Production Server" {
+    component "Reverse Proxy" as nginx {
+        [Nginx/Apache] as proxy
+        note right: SSL termination\nLoad balancing\nStatic files
+    }
+
+    component "Application Server" as app_server {
+        [Uvicorn/Gunicorn] as uvicorn
+        [FastAPI Application] as fastapi
+        [NLU Service] as nlu
+        note right: ASGI server\nAsync request handling\nWorker processes
+    }
+
+    component "Core NLU Engine" as engine {
+        [Intent Classifier] as intent
+        [Slot Extractor] as slots
+        [Vietnamese Preprocessor] as preprocessor
+        [Cache System] as cache
+    }
+
+    database "File Storage" as storage {
+        [Training Data] as training_data
+        [ML Models] as models
+        [Lookup Data] as lookup
+        [Log Files] as logs
+        [Configuration] as config
+    }
+
+    component "Monitoring" as monitoring {
+        [Performance Monitor] as perf_monitor
+        [Health Checks] as health
+        [Metrics Collection] as metrics
+        [Logging System] as logging
+    }
+}
+
+node "Development Environment" as dev {
+    component "Virtual Environment" as venv {
+        [Python 3.12] as python
+        [Dependencies] as deps
+        note right: FastAPI, scikit-learn\nPandas, Pydantic\nUvicorn
+    }
+
+    database "Local Storage" as local_storage {
+        [Source Code] as source
+        [Test Data] as test_data
+        [Local Models] as local_models
+    }
+}
+
+' External connections
+browser --> proxy : HTTPS/443
+mobile --> proxy : HTTPS/443
+client --> proxy : HTTPS/443
+
+' Internal connections
+proxy --> uvicorn : HTTP/8000
+uvicorn --> fastapi
+fastapi --> nlu
+
+' NLU processing
+nlu --> intent
+nlu --> slots
+intent --> preprocessor
+slots --> preprocessor
+nlu --> cache
+
+' Data access
+intent --> models : Load/Save
+slots --> lookup : Exercise/Meal data
+nlu --> training_data : Training
+fastapi --> logs : Write logs
+nlu --> config : Read settings
+
+' Monitoring
+nlu --> perf_monitor
+fastapi --> health
+perf_monitor --> metrics
+fastapi --> logging
+
+' Development
+dev --> storage : Deploy
+source --> models : Train/Export
+
+package "External Services" {
+    cloud "Monitoring Services" as external_monitoring {
+        [Prometheus] as prometheus
+        [Grafana] as grafana
+        [ELK Stack] as elk
+    }
+
+    cloud "CI/CD Pipeline" as cicd {
+        [GitHub Actions] as github
+        [Docker Registry] as docker
+        [Deployment Scripts] as deploy
+    }
+}
+
+' External monitoring connections
+metrics ..> prometheus : Export metrics
+logs ..> elk : Ship logs
+health ..> grafana : Display dashboards
+
+' CI/CD connections
+source ..> github : Version control
+github ..> docker : Build images
+docker ..> app_server : Deploy
+
+note as deployment_note
+**Deployment Configurations:**
+
+**Development:**
+• Local Python virtual environment
+• SQLite for simple data storage
+• File-based logging
+• Hot reload enabled
+
+**Staging:**
+• Docker containers
+• Shared file storage
+• Centralized logging
+• Load testing
+
+**Production:**
+• Kubernetes/Docker Swarm
+• Persistent volumes for models
+• Redis for caching (optional)
+• High availability setup
+• SSL/TLS encryption
+• Rate limiting
+• Health monitoring
+end note
+
+note as scaling_note
+**Scaling Strategies:**
+
+**Horizontal Scaling:**
+• Multiple FastAPI instances
+• Load balancer distribution
+• Shared model storage
+• Distributed caching
+
+**Vertical Scaling:**
+• Increased CPU/RAM
+• SSD storage for models
+• Optimized batch sizes
+• Memory caching
+
+**Performance Tuning:**
+• Model quantization
+• Response compression
+• Keep-alive connections
+• Async processing
+end note
+
+@enduml

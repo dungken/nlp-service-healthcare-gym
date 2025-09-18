@@ -1,0 +1,144 @@
+@startuml Vietnamese NLU Data Flow Diagram
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam activity {
+    BackgroundColor #E8F4FD
+    BorderColor #1E88E5
+    ArrowColor #1565C0
+    StartColor #4CAF50
+    EndColor #F44336
+    DiamondBackgroundColor #FFF3E0
+    DiamondBorderColor #FF9800
+}
+
+title Vietnamese NLU Service - Data Flow & Processing
+
+|#LightBlue|Client Request|
+start
+:Client sends POST request\n**"/nlu/parse"**\n{"text": "tôi vừa tập squat 3x10 với 50kg"};
+
+|#LightGreen|Request Validation|
+:Validate request using\n**Pydantic TextRequest**;
+if (Valid request?) then (yes)
+    :Extract text from request;
+else (no)
+    :Return 400 Bad Request\nValidation errors;
+    stop
+endif
+
+|#LightCyan|Caching Layer|
+:Check cache for\n**text + intent combination**;
+if (Cache hit?) then (yes)
+    :Return cached result\nUpdate performance metrics;
+    :Format response as\n**NLUResponse**;
+    stop
+else (no)
+    :Continue to processing;
+endif
+
+|#LightYellow|Vietnamese Preprocessing|
+partition "Text Preprocessing" {
+    :Input: Raw Vietnamese text\n"tôi vừa tập squat 3x10 với 50kg";
+    :**1. Unicode Normalization**\nNFC normalization for Vietnamese chars;
+    :**2. Lowercase Conversion**\n"tôi vừa tập squat 3x10 với 50kg";
+    :**3. Synonym Expansion**\nExpand exercise/food synonyms\n"squat" + variations;
+    :**4. Special Character Removal**\nKeep Vietnamese chars + numbers\nRemove punctuation, symbols;
+    :**5. Whitespace Normalization**\nClean multiple spaces;
+    :Output: Clean text\n"tôi vừa tập squat 3x10 với 50kg";
+}
+
+|#LightPink|Intent Classification|
+partition "Intent Classification Pipeline" {
+    :Load **TF-IDF Vectorizer**\nngram_range=(1,2)\nmax_features=10000;
+    :Transform text to\n**TF-IDF features**\nSparse vector representation;
+    :Apply **LogisticRegression**\nclass_weight='balanced'\nmax_iter=10000;
+    :Get prediction probabilities\nfor all 5 intents;
+    :Select highest confidence\n**intent + confidence**;
+    :Result: ("log_workout", 0.99);
+}
+
+|#LightGray|Intent-Based Processing|
+if (Intent type?) then (log_workout)
+    |#Orange|Workout Slot Extraction|
+    partition "Workout Pattern Matching" {
+        :Apply **sets_reps pattern**\n(?P<sets>\\d+)\\s*[x×*]\\s*(?P<reps>\\d+)\nMatch: "3x10" → sets=3, reps=10;
+
+        :Apply **weight pattern**\n(?P<weight>\\d+(?:\\.\\d+)?)\\s*(?P<unit_weight>kg|kí|ki)\nMatch: "50kg" → weight=50.0, unit_weight="kg";
+
+        :Apply **exercise name lookup**\nFuzzy match against exercise.csv\n112 Vietnamese exercises;
+
+        :Validate extracted values\nsets: 1-50, reps: 1-100\nweight: 0-500kg;
+
+        :Normalize units\nkí→kg, ki→kg, pound→lb;
+    }
+elseif (log_meal) then
+    |#Green|Meal Slot Extraction|
+    partition "Meal Pattern Matching" {
+        :Apply **quantity pattern**\n(?P<quantity>\\d+(?:\\.\\d+)?)\\s*(?P<unit>g|kg|ly)\nExtract food quantities;
+
+        :Apply **kcal pattern**\n(?P<kcal>\\d+)\\s*(?:kcal|calo)\nExtract calorie information;
+
+        :Apply **food name lookup**\nFuzzy match against meal.csv\n118 Vietnamese foods;
+
+        :Validate and normalize\nquantity: 0-2000g, kcal: 1-5000;
+    }
+elseif (set_goal) then
+    |#Purple|Goal Slot Extraction|
+    partition "Goal Pattern Matching" {
+        :Apply **target_weight pattern**\n(?P<target_weight>\\d+(?:\\.\\d+)?)\\s*kg;
+
+        :Apply **sessions_per_week pattern**\n(?P<sessions>\\d+)\\s*lần.*tuần;
+
+        :Extract **goal_type** from keywords\ngiảm→weight_loss, tăng→weight_gain\nduy trì→maintain;
+
+        :Validate ranges\ntarget_weight: 30-200kg\nsessions: 1-14 per week;
+    }
+elseif (symptom_report) then
+    |#Red|Symptom Slot Extraction|
+    partition "Symptom Pattern Matching" {
+        :Apply **severity pattern**\n(?P<severity>\\d+)(?:/10|\\s*điểm)\nExtract pain severity 0-10;
+
+        :Apply **pain_area pattern**\n(?P<pain_area>lưng|gối|vai|back|knee|shoulder)\nNormalize to English terms;
+
+        :Validate severity: 0-10 scale;
+    }
+else (ask_plan)
+    |#Gray|No Slot Extraction|
+    :No specific slots for\ninformational intent;
+endif
+
+|#LightBlue|Response Formation|
+partition "Response Assembly" {
+    :Collect all extracted slots\nConvert to list format\n[{key: value}, {key: value}];
+
+    :Calculate processing time\nEnd timestamp - start timestamp;
+
+    :Create **NLUResponse** object\n{intent, slots, confidence, processing_time_ms};
+
+    :Store result in cache\nKey: text + intent;
+
+    :Update performance metrics\nrequests_total++, intent_distribution[intent]++;
+}
+
+|#LightGreen|Response Delivery|
+:Return JSON response\n**200 OK**;
+
+:Example Response:\n{\n  "intent": "log_workout",\n  "slots": [\n    {"exercise_name": "squat"},\n    {"sets": 3},\n    {"reps": 10},\n    {"weight": 50.0},\n    {"unit_weight": "kg"}\n  ],\n  "confidence": 0.99,\n  "processing_time_ms": 12.5\n};
+
+stop
+
+note right
+  **Error Handling at Each Stage:**
+  • Request validation errors → 400
+  • Model not loaded → 503
+  • Processing failures → 500
+  • Invalid input → 400
+
+  **Performance Optimizations:**
+  • LRU cache for repeated requests
+  • Batch processing for multiple texts
+  • Efficient regex compilation
+  • Memory-optimized data structures
+end note
+
+@enduml

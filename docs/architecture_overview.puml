@@ -1,0 +1,120 @@
+@startuml Vietnamese NLU Service Architecture Overview
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam componentStyle rectangle
+skinparam linetype ortho
+skinparam class {
+    BackgroundColor #E8F4FD
+    BorderColor #1E88E5
+    ArrowColor #1565C0
+}
+
+title Vietnamese NLU Service - Architecture & Workflow Overview
+
+package "Client Layer" {
+    [Web Browser] as browser
+    [Mobile App] as mobile
+    [API Client] as client
+}
+
+package "API Gateway" {
+    [FastAPI Server] as fastapi
+    [CORS Middleware] as cors
+    [Exception Handler] as exception
+}
+
+package "Core Services" {
+    [NLU Service] as nlu_service
+    [Performance Monitor] as monitor
+    [Cache Manager] as cache
+}
+
+package "NLU Processing" {
+    [Vietnamese Preprocessor] as preprocessor
+    [Intent Classifier] as intent
+    [Slot Extractor] as slots
+}
+
+package "Data Layer" {
+    [Training Data\n(nlu_train.jsonl)] as training
+    [Exercise Lookup\n(exercise.csv)] as exercise_data
+    [Meal Lookup\n(meal.csv)] as meal_data
+    [Trained Model\n(intent_model.pkl)] as model
+}
+
+package "Configuration" {
+    [Settings Manager] as settings
+    [Environment Variables] as env
+    [Logging Config] as logging
+}
+
+package "Storage" {
+    [File System] as filesystem
+    [Log Files] as logs
+    [Cache Storage] as cache_storage
+}
+
+' Client connections
+browser --> fastapi : HTTP/HTTPS
+mobile --> fastapi : REST API
+client --> fastapi : JSON requests
+
+' API layer
+fastapi --> cors
+fastapi --> exception
+fastapi --> nlu_service
+
+' Core service connections
+nlu_service --> monitor
+nlu_service --> cache
+nlu_service --> intent
+nlu_service --> slots
+
+' Processing flow
+intent --> preprocessor
+slots --> preprocessor
+intent --> model
+slots --> exercise_data
+slots --> meal_data
+
+' Data connections
+training --> model : trains
+model --> filesystem : saves/loads
+exercise_data --> filesystem
+meal_data --> filesystem
+logs --> filesystem
+
+' Configuration
+settings --> env
+settings --> logging
+nlu_service --> settings
+
+' Cache connections
+cache --> cache_storage
+monitor --> cache_storage
+
+note right of nlu_service
+  Main orchestrator handling:
+  - Request validation
+  - Processing coordination
+  - Response formatting
+  - Error handling
+end note
+
+note right of intent
+  TF-IDF + LogisticRegression
+  - Vietnamese text preprocessing
+  - Unicode normalization
+  - Synonym expansion
+  - 5 intent classification
+end note
+
+note right of slots
+  Regex-based extraction with:
+  - Pattern validation
+  - Value normalization
+  - Fuzzy matching
+  - Unit conversion
+end note
+
+@enduml

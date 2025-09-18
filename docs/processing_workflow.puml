@@ -1,0 +1,178 @@
+@startuml Vietnamese NLU Processing Workflow
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam sequenceArrowThickness 2
+skinparam roundcorner 10
+skinparam sequence {
+    ArrowColor #1565C0
+    ActorBorderColor #1E88E5
+    LifeLineBorderColor #42A5F5
+    ParticipantBorderColor #1976D2
+    ParticipantBackgroundColor #E3F2FD
+}
+
+title Vietnamese NLU Service - Processing Workflow
+
+actor Client
+participant "FastAPI\nEndpoint" as API
+participant "NLU Service" as NLU
+participant "Performance\nMonitor" as Monitor
+participant "Vietnamese\nPreprocessor" as Preprocessor
+participant "Intent\nClassifier" as Intent
+participant "Slot\nExtractor" as Slots
+participant "Cache\nSystem" as Cache
+database "ML Model" as Model
+database "Lookup\nData" as Data
+
+== Single Text Processing ==
+
+Client -> API: POST /nlu/parse\n{"text": "tôi vừa tập squat 3x10 với 50kg"}
+activate API
+
+API -> API: Validate request\n(Pydantic model)
+alt Invalid request
+    API -> Client: 400 Bad Request
+else Valid request
+    API -> NLU: process_single(text)
+    activate NLU
+
+    NLU -> Monitor: Start timing
+    activate Monitor
+
+    ' Check cache first
+    NLU -> Cache: Check cache(text + intent)
+    activate Cache
+    alt Cache hit
+        Cache -> NLU: Return cached result
+        deactivate Cache
+        NLU -> Monitor: Record cache hit
+        NLU -> API: Return result
+    else Cache miss
+        deactivate Cache
+
+        ' Intent Classification
+        NLU -> Intent: predict(text)
+        activate Intent
+
+        Intent -> Preprocessor: preprocess(text)
+        activate Preprocessor
+
+        Preprocessor -> Preprocessor: 1. Unicode normalization\n2. Lowercase conversion\n3. Synonym expansion\n4. Special char removal\n5. Whitespace normalization
+
+        Preprocessor -> Intent: cleaned_text
+        deactivate Preprocessor
+
+        Intent -> Model: TF-IDF vectorization\n+ LogisticRegression
+        activate Model
+        Model -> Intent: prediction + confidence
+        deactivate Model
+
+        Intent -> NLU: (intent, confidence)
+        deactivate Intent
+
+        ' Slot Extraction
+        NLU -> Slots: extract_slots(text, intent)
+        activate Slots
+
+        Slots -> Preprocessor: preprocess(text)
+        activate Preprocessor
+        Preprocessor -> Slots: cleaned_text
+        deactivate Preprocessor
+
+        ' Pattern matching based on intent
+        alt intent == "log_workout"
+            Slots -> Slots: Apply workout patterns:\n- sets_reps: (\\d+)x(\\d+)\n- weight: (\\d+(?:\\.\\d+)?)\\s*(kg|kí)\n- duration: (\\d+)\\s*(phút|min)
+            Slots -> Data: Fuzzy match exercise names
+            activate Data
+            Data -> Slots: exercise_name
+            deactivate Data
+        else intent == "log_meal"
+            Slots -> Slots: Apply meal patterns:\n- quantity: (\\d+(?:\\.\\d+)?)\\s*(g|kg|ly)\n- kcal: (\\d+)\\s*kcal
+            Slots -> Data: Fuzzy match food names
+            activate Data
+            Data -> Slots: food_name
+            deactivate Data
+        else intent == "set_goal"
+            Slots -> Slots: Apply goal patterns:\n- target_weight: (\\d+(?:\\.\\d+)?)\\s*kg\n- sessions_per_week: (\\d+)\\s*lần.*tuần
+            Slots -> Slots: Extract goal_type from keywords
+        else intent == "symptom_report"
+            Slots -> Slots: Apply symptom patterns:\n- pain_area: (lưng|gối|vai)\n- severity: (\\d+)/10
+        end
+
+        Slots -> Slots: Validate extracted values\n& Normalize units
+
+        Slots -> NLU: slots_dict
+        deactivate Slots
+
+        ' Format response
+        NLU -> NLU: Format slots as list\n[{key: value}, ...]
+
+        ' Cache result
+        NLU -> Cache: Store result
+        activate Cache
+        Cache -> NLU: Cached
+        deactivate Cache
+
+        NLU -> Monitor: Record success + timing
+        deactivate Monitor
+
+        NLU -> API: {intent, slots, confidence, processing_time_ms}
+        deactivate NLU
+    end
+
+    API -> Client: 200 OK\nNLUResponse JSON
+end
+deactivate API
+
+== Batch Processing ==
+
+Client -> API: POST /nlu/parse/batch\n{"texts": ["tập squat 3x10", "ăn cơm 200g"]}
+activate API
+
+API -> NLU: process_batch(texts)
+activate NLU
+
+NLU -> Monitor: Start batch timing
+activate Monitor
+
+loop For each text
+    NLU -> Intent: predict_batch(texts)
+    activate Intent
+    Intent -> Model: Batch TF-IDF + prediction
+    activate Model
+    Model -> Intent: List of (intent, confidence)
+    deactivate Model
+    Intent -> NLU: batch_results
+    deactivate Intent
+
+    NLU -> Slots: extract_slots(text, intent)
+    activate Slots
+    Slots -> NLU: slots for each text
+    deactivate Slots
+
+    NLU -> Monitor: Record individual metrics
+end
+
+NLU -> Monitor: Record batch completion
+deactivate Monitor
+
+NLU -> API: BatchNLUResponse
+deactivate NLU
+
+API -> Client: 200 OK\nBatch results
+deactivate API
+
+== Error Handling ==
+
+note over API, NLU
+    Error handling at multiple levels:
+    1. Pydantic validation errors
+    2. NLU processing exceptions
+    3. Model loading failures
+    4. Cache system errors
+
+    All errors are logged and return
+    appropriate HTTP status codes
+end note
+
+@enduml

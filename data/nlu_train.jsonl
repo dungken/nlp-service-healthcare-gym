@@ -1,0 +1,500 @@
+{"text": "food tracking nem chua rán 300 kcal", "intent": "log_meal", "slots": [{"food_name": "nem chua rán"}, {"kcal": 300}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "snack kho quẹt 100g", "intent": "log_meal", "slots": [{"food_name": "kho quẹt"}, {"quantity": 100}, {"unit": "g"}]}
+{"text": "mục tiêu tập 4 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "goal giảm cân 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 75}]}
+{"text": "đau lưng 9 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 9}]}
+{"text": "uncomfortable ở đầu gối", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "uống bò lá lốt 200ly", "intent": "log_meal", "slots": [{"food_name": "bò lá lốt"}, {"quantity": 200}, {"unit": "ly"}]}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "đặt mục tiêu tăng cân", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "meal bánh tôm hồ tây 400 calories", "intent": "log_meal", "slots": [{"food_name": "bánh tôm hồ tây"}, {"kcal": 400}]}
+{"text": "hurt knee khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "lịch tập như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "workout calf raise variation với 60kg", "intent": "log_workout", "slots": [{"exercise_name": "calf raise variation"}, {"weight": 60}, {"unit_weight": "kg"}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "triệu chứng đau lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "meal plan cho bulk", "intent": "ask_plan", "slots": []}
+{"text": "đã tập plank 4 set với 70kg", "intent": "log_workout", "slots": [{"exercise_name": "plank"}, {"sets": 4}, {"weight": 70}, {"unit_weight": "kg"}]}
+{"text": "schedule tập luyện ra sao", "intent": "ask_plan", "slots": []}
+{"text": "ăn sáng miến lươn", "intent": "log_meal", "slots": [{"food_name": "miến lươn"}]}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "knee pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "chạy bộ 60 min", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "min"}]}
+{"text": "hurt shoulder khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "hôm nay tập pull up variation 5 set 8 reps", "intent": "log_workout", "slots": [{"exercise_name": "pull up variation"}, {"sets": 5}, {"reps": 8}]}
+{"text": "ăn trưa 100 bát chả cá lã vọng", "intent": "log_meal", "slots": [{"food_name": "chả cá lã vọng"}, {"quantity": 100}, {"unit": "bát"}]}
+{"text": "tập 5 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "rear delt fly 30 min", "intent": "log_workout", "slots": [{"exercise_name": "rear delt fly"}, {"duration": 30}, {"unit_time": "min"}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "food tracking cháo yến mạch 300 kcal", "intent": "log_meal", "slots": [{"food_name": "cháo yến mạch"}, {"kcal": 300}]}
+{"text": "uống sữa chua hy lạp và quả mọng 250ml", "intent": "log_meal", "slots": [{"food_name": "sữa chua hy lạp và quả mọng"}, {"quantity": 250}, {"unit": "ml"}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "goal tăng cân 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 75}]}
+{"text": "muốn duy trì xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 55}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "workout calf raise variation với 100lb", "intent": "log_workout", "slots": [{"exercise_name": "calf raise variation"}, {"weight": 100}, {"unit_weight": "lb"}]}
+{"text": "kế hoạch tập gym", "intent": "ask_plan", "slots": []}
+{"text": "đặt mục tiêu gain weight", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "hurt vai khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "tư vấn workout", "intent": "ask_plan", "slots": []}
+{"text": "knee pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "meal sườn xào chua ngọt 400 calories", "intent": "log_meal", "slots": [{"food_name": "sườn xào chua ngọt"}, {"kcal": 400}]}
+{"text": "goal tăng cân 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 75}]}
+{"text": "meal phở cuốn 600 calories", "intent": "log_meal", "slots": [{"food_name": "phở cuốn"}, {"kcal": 600}]}
+{"text": "đau shoulder mức độ 3/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 3}]}
+{"text": "meal plan cho bulk", "intent": "ask_plan", "slots": []}
+{"text": "food tracking thịt bò hầm tiêu xanh 500 kcal", "intent": "log_meal", "slots": [{"food_name": "thịt bò hầm tiêu xanh"}, {"kcal": 500}]}
+{"text": "gym 45 phút hôm nay", "intent": "log_workout", "slots": [{"duration": 45}, {"unit_time": "phút"}]}
+{"text": "đau lưng mức độ 7/10", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 7}]}
+{"text": "đầu gối pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "vai pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "muốn gain weight 60kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "meal plan cho bulk", "intent": "ask_plan", "slots": []}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "gym 20 giây hôm nay", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "giây"}]}
+{"text": "hurt vai khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "tập mountain climber variation 5x8", "intent": "log_workout", "slots": [{"exercise_name": "mountain climber variation"}, {"sets": 5}, {"reps": 8}]}
+{"text": "triệu chứng đau vai", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "goal gain weight 60kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "uống canh khổ qua nhồi thịt 100bát", "intent": "log_meal", "slots": [{"food_name": "canh khổ qua nhồi thịt"}, {"quantity": 100}, {"unit": "bát"}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "tôi vừa tập face pull 3x10 với 50kg", "intent": "log_workout", "slots": [{"exercise_name": "face pull"}, {"sets": 3}, {"reps": 10}, {"weight": 50}, {"unit_weight": "kg"}]}
+{"text": "đau vai mức độ 6/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 6}]}
+{"text": "ăn sáng tempeh chiên", "intent": "log_meal", "slots": [{"food_name": "tempeh chiên"}]}
+{"text": "muốn gain weight 70kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 70}]}
+{"text": "tôi vừa tập side lateral raise variation 3x12 với 40kg", "intent": "log_workout", "slots": [{"exercise_name": "side lateral raise variation"}, {"sets": 3}, {"reps": 12}, {"weight": 40}, {"unit_weight": "kg"}]}
+{"text": "hôm nay tập pull up 4 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "pull up"}, {"sets": 4}, {"reps": 15}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "shoulder pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "meal cá kèo nướng muối ớt 400 calories", "intent": "log_meal", "slots": [{"food_name": "cá kèo nướng muối ớt"}, {"kcal": 400}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "uống nem chua rán 250ml", "intent": "log_meal", "slots": [{"food_name": "nem chua rán"}, {"quantity": 250}, {"unit": "ml"}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "đau vai mức độ 9/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 9}]}
+{"text": "đau knee mức độ 9/10", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 9}]}
+{"text": "chạy bộ 20 s", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "s"}]}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đặt mục tiêu giảm cân", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "workout dumbbell fly với 100kg", "intent": "log_workout", "slots": [{"exercise_name": "dumbbell fly"}, {"weight": 100}, {"unit_weight": "kg"}]}
+{"text": "schedule tập luyện ra sao", "intent": "ask_plan", "slots": []}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "ăn lẩu mắm 250ly với 600 kcal", "intent": "log_meal", "slots": [{"food_name": "lẩu mắm"}, {"quantity": 250}, {"unit": "ly"}, {"kcal": 600}]}
+{"text": "lịch tập như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "plank variation 20 s", "intent": "log_workout", "slots": [{"exercise_name": "plank variation"}, {"duration": 20}, {"unit_time": "s"}]}
+{"text": "goal gain weight 65kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 65}]}
+{"text": "ăn salad ức gà 150bát với 500 kcal", "intent": "log_meal", "slots": [{"food_name": "salad ức gà"}, {"quantity": 150}, {"unit": "bát"}, {"kcal": 500}]}
+{"text": "tập hammer curl 3x10", "intent": "log_workout", "slots": [{"exercise_name": "hammer curl"}, {"sets": 3}, {"reps": 10}]}
+{"text": "tư vấn workout", "intent": "ask_plan", "slots": []}
+{"text": "đã tập box jump 5 set với 50kg", "intent": "log_workout", "slots": [{"exercise_name": "box jump"}, {"sets": 5}, {"weight": 50}, {"unit_weight": "kg"}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "workout skull crusher với 40lb", "intent": "log_workout", "slots": [{"exercise_name": "skull crusher"}, {"weight": 40}, {"unit_weight": "lb"}]}
+{"text": "ăn trưa 100 ml cà pháo mắm tôm", "intent": "log_meal", "slots": [{"food_name": "cà pháo mắm tôm"}, {"quantity": 100}, {"unit": "ml"}]}
+{"text": "triệu chứng đau shoulder", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "food tracking vịt om sấu 500 kcal", "intent": "log_meal", "slots": [{"food_name": "vịt om sấu"}, {"kcal": 500}]}
+{"text": "đau vai mức độ 7/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 7}]}
+{"text": "gym 20 phút hôm nay", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "phút"}]}
+{"text": "shoulder pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "muốn tăng cân xuống 80kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 80}]}
+{"text": "schedule tập luyện ra sao", "intent": "ask_plan", "slots": []}
+{"text": "đặt mục tiêu gain weight", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "đã tập burpee 3 set với 40lb", "intent": "log_workout", "slots": [{"exercise_name": "burpee"}, {"sets": 3}, {"weight": 40}, {"unit_weight": "lb"}]}
+{"text": "snack miến lươn 250bát", "intent": "log_meal", "slots": [{"food_name": "miến lươn"}, {"quantity": 250}, {"unit": "bát"}]}
+{"text": "đặt mục tiêu gain weight", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "ăn sáng chè hạt sen", "intent": "log_meal", "slots": [{"food_name": "chè hạt sen"}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "meal đậu phụ tứ xuyên 400 calories", "intent": "log_meal", "slots": [{"food_name": "đậu phụ tứ xuyên"}, {"kcal": 400}]}
+{"text": "food tracking phở cuốn 200 kcal", "intent": "log_meal", "slots": [{"food_name": "phở cuốn"}, {"kcal": 200}]}
+{"text": "triệu chứng đau knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "back pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đặt mục tiêu gain weight", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "đau lưng 9 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 9}]}
+{"text": "snack salad ức gà 150g", "intent": "log_meal", "slots": [{"food_name": "salad ức gà"}, {"quantity": 150}, {"unit": "g"}]}
+{"text": "đau vai 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 6}]}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "đau vai 9 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 9}]}
+{"text": "chạy bộ 60 giây", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "giây"}]}
+{"text": "food tracking cháo lòng 400 kcal", "intent": "log_meal", "slots": [{"food_name": "cháo lòng"}, {"kcal": 400}]}
+{"text": "snack thịt bò hầm tiêu xanh 250ml", "intent": "log_meal", "slots": [{"food_name": "thịt bò hầm tiêu xanh"}, {"quantity": 250}, {"unit": "ml"}]}
+{"text": "goal lose weight 55kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 55}]}
+{"text": "goal tăng cân 60kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "muốn duy trì xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 55}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "hôm nay tập good morning variation 3 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "good morning variation"}, {"sets": 3}, {"reps": 15}]}
+{"text": "tôi vừa tập ab wheel rollout 3x8 với 70lb", "intent": "log_workout", "slots": [{"exercise_name": "ab wheel rollout"}, {"sets": 3}, {"reps": 8}, {"weight": 70}, {"unit_weight": "lb"}]}
+{"text": "mục tiêu tập 5 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "snack khoai lang nướng 250g", "intent": "log_meal", "slots": [{"food_name": "khoai lang nướng"}, {"quantity": 250}, {"unit": "g"}]}
+{"text": "hôm nay tập push up 5 set 12 reps", "intent": "log_workout", "slots": [{"exercise_name": "push up"}, {"sets": 5}, {"reps": 12}]}
+{"text": "uncomfortable ở lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "muốn giảm cân 75kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 75}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "hurt đầu gối khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "vai pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "ăn trưa 300 ly bánh tôm hồ tây", "intent": "log_meal", "slots": [{"food_name": "bánh tôm hồ tây"}, {"quantity": 300}, {"unit": "ly"}]}
+{"text": "muốn duy trì 75kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 75}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "đặt mục tiêu tăng cân", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "food tracking cơm chiên dương châu 300 kcal", "intent": "log_meal", "slots": [{"food_name": "cơm chiên dương châu"}, {"kcal": 300}]}
+{"text": "đã tập front squat 3 set với 70lb", "intent": "log_workout", "slots": [{"exercise_name": "front squat"}, {"sets": 3}, {"weight": 70}, {"unit_weight": "lb"}]}
+{"text": "hurt đầu gối khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "muốn tăng cân xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 55}]}
+{"text": "goal giảm cân 70kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 70}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "uống tào phớ nước đường gừng 250bát", "intent": "log_meal", "slots": [{"food_name": "tào phớ nước đường gừng"}, {"quantity": 250}, {"unit": "bát"}]}
+{"text": "uống ức gà áp chảo 300bát", "intent": "log_meal", "slots": [{"food_name": "ức gà áp chảo"}, {"quantity": 300}, {"unit": "bát"}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "meal cá diêu hồng hấp gừng 300 calories", "intent": "log_meal", "slots": [{"food_name": "cá diêu hồng hấp gừng"}, {"kcal": 300}]}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "uống vịt quay 100g", "intent": "log_meal", "slots": [{"food_name": "vịt quay"}, {"quantity": 100}, {"unit": "g"}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "workout plan cho beginner", "intent": "ask_plan", "slots": []}
+{"text": "gym 60 phút hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "phút"}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "đã tập glute kickback variation 3 set với 80lb", "intent": "log_workout", "slots": [{"exercise_name": "glute kickback variation"}, {"sets": 3}, {"weight": 80}, {"unit_weight": "lb"}]}
+{"text": "đã tập push up variation 4 set với 70kg", "intent": "log_workout", "slots": [{"exercise_name": "push up variation"}, {"sets": 4}, {"weight": 70}, {"unit_weight": "kg"}]}
+{"text": "gym 30 s hôm nay", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "s"}]}
+{"text": "muốn duy trì xuống 65kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 65}]}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "muốn tăng cân xuống 80kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 80}]}
+{"text": "đặt mục tiêu giảm cân", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "chạy bộ 20 giây", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "giây"}]}
+{"text": "lat pulldown variation 60 phút", "intent": "log_workout", "slots": [{"exercise_name": "lat pulldown variation"}, {"duration": 60}, {"unit_time": "phút"}]}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "mục tiêu tập 5 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "tập 5 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "muốn lose weight 65kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 65}]}
+{"text": "chạy bộ 20 phút", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "phút"}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "hôm nay tập side plank 4 set 12 reps", "intent": "log_workout", "slots": [{"exercise_name": "side plank"}, {"sets": 4}, {"reps": 12}]}
+{"text": "mục tiêu tập 4 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "ăn ốc len xào dừa 100bát với 600 kcal", "intent": "log_meal", "slots": [{"food_name": "ốc len xào dừa"}, {"quantity": 100}, {"unit": "bát"}, {"kcal": 600}]}
+{"text": "ăn trưa 150 g chân gà sả tắc", "intent": "log_meal", "slots": [{"food_name": "chân gà sả tắc"}, {"quantity": 150}, {"unit": "g"}]}
+{"text": "workout plan cho beginner", "intent": "ask_plan", "slots": []}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "gym 60 min hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "min"}]}
+{"text": "chạy bộ 60 min", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "min"}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "muốn giảm cân 65kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 65}]}
+{"text": "đã tập chest fly variation 3 set với 80lb", "intent": "log_workout", "slots": [{"exercise_name": "chest fly variation"}, {"sets": 3}, {"weight": 80}, {"unit_weight": "lb"}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "gym 30 s hôm nay", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "s"}]}
+{"text": "đau vai 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 6}]}
+{"text": "ăn trưa 100 ml nem rán (chả giò)", "intent": "log_meal", "slots": [{"food_name": "nem rán (chả giò)"}, {"quantity": 100}, {"unit": "ml"}]}
+{"text": "đau lưng 9 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 9}]}
+{"text": "triệu chứng đau knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "đau đầu gối 9 điểm", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 9}]}
+{"text": "đau vai 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 6}]}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "gym 60 giây hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "giây"}]}
+{"text": "uống ếch xào sả ớt 150bát", "intent": "log_meal", "slots": [{"food_name": "ếch xào sả ớt"}, {"quantity": 150}, {"unit": "bát"}]}
+{"text": "hôm nay tập side plank 4 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "side plank"}, {"sets": 4}, {"reps": 15}]}
+{"text": "meal mì quảng 300 calories", "intent": "log_meal", "slots": [{"food_name": "mì quảng"}, {"kcal": 300}]}
+{"text": "vai pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "uncomfortable ở shoulder", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "meal phá lấu 600 calories", "intent": "log_meal", "slots": [{"food_name": "phá lấu"}, {"kcal": 600}]}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "tư vấn workout", "intent": "ask_plan", "slots": []}
+{"text": "đã tập barbell row variation 4 set với 60kg", "intent": "log_workout", "slots": [{"exercise_name": "barbell row variation"}, {"sets": 4}, {"weight": 60}, {"unit_weight": "kg"}]}
+{"text": "hammer curl 45 giây", "intent": "log_workout", "slots": [{"exercise_name": "hammer curl"}, {"duration": 45}, {"unit_time": "giây"}]}
+{"text": "workout lunge với 40lb", "intent": "log_workout", "slots": [{"exercise_name": "lunge"}, {"weight": 40}, {"unit_weight": "lb"}]}
+{"text": "uncomfortable ở knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "snack cá hồi nướng măng tây 150ml", "intent": "log_meal", "slots": [{"food_name": "cá hồi nướng măng tây"}, {"quantity": 150}, {"unit": "ml"}]}
+{"text": "workout rear delt fly với 40kg", "intent": "log_workout", "slots": [{"exercise_name": "rear delt fly"}, {"weight": 40}, {"unit_weight": "kg"}]}
+{"text": "ăn sáng bún bò huế", "intent": "log_meal", "slots": [{"food_name": "bún bò huế"}]}
+{"text": "đặt mục tiêu lose weight", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "meal plan cho bulk", "intent": "ask_plan", "slots": []}
+{"text": "hurt knee khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "kế hoạch tập gym", "intent": "ask_plan", "slots": []}
+{"text": "muốn gain weight 70kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 70}]}
+{"text": "uncomfortable ở knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "uống ốc hương rang muối 250ly", "intent": "log_meal", "slots": [{"food_name": "ốc hương rang muối"}, {"quantity": 250}, {"unit": "ly"}]}
+{"text": "hôm nay tập front squat 3 set 8 reps", "intent": "log_workout", "slots": [{"exercise_name": "front squat"}, {"sets": 3}, {"reps": 8}]}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "ăn sáng tôm rim mặn ngọt", "intent": "log_meal", "slots": [{"food_name": "tôm rim mặn ngọt"}]}
+{"text": "muốn tăng cân xuống 65kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 65}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "ăn tai heo ngâm sả tắc 100bát với 200 kcal", "intent": "log_meal", "slots": [{"food_name": "tai heo ngâm sả tắc"}, {"quantity": 100}, {"unit": "bát"}, {"kcal": 200}]}
+{"text": "ăn cá diêu hồng hấp gừng 100g với 400 kcal", "intent": "log_meal", "slots": [{"food_name": "cá diêu hồng hấp gừng"}, {"quantity": 100}, {"unit": "g"}, {"kcal": 400}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "đau lưng 3 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 3}]}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "tập dumbbell fly variation 3x12", "intent": "log_workout", "slots": [{"exercise_name": "dumbbell fly variation"}, {"sets": 3}, {"reps": 12}]}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "goal lose weight 80kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 80}]}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "muốn giảm cân xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 55}]}
+{"text": "back pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "triệu chứng đau lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "chạy bộ 30 giây", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "giây"}]}
+{"text": "meal gỏi cuốn tôm thịt 400 calories", "intent": "log_meal", "slots": [{"food_name": "gỏi cuốn tôm thịt"}, {"kcal": 400}]}
+{"text": "mục tiêu tập 4 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "mục tiêu tập 5 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "uống đậu lăng hầm 200ly", "intent": "log_meal", "slots": [{"food_name": "đậu lăng hầm"}, {"quantity": 200}, {"unit": "ly"}]}
+{"text": "tôi vừa tập sumo deadlift variation 4x8 với 50lb", "intent": "log_workout", "slots": [{"exercise_name": "sumo deadlift variation"}, {"sets": 4}, {"reps": 8}, {"weight": 50}, {"unit_weight": "lb"}]}
+{"text": "tư vấn workout", "intent": "ask_plan", "slots": []}
+{"text": "đã tập good morning variation 5 set với 100kg", "intent": "log_workout", "slots": [{"exercise_name": "good morning variation"}, {"sets": 5}, {"weight": 100}, {"unit_weight": "kg"}]}
+{"text": "vai pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "hôm nay tập arnold press 5 set 12 reps", "intent": "log_workout", "slots": [{"exercise_name": "arnold press"}, {"sets": 5}, {"reps": 12}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "snack cơm chiên dương châu 250g", "intent": "log_meal", "slots": [{"food_name": "cơm chiên dương châu"}, {"quantity": 250}, {"unit": "g"}]}
+{"text": "đặt mục tiêu tăng cân", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "uncomfortable ở lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "ăn cơm gạo lứt muối mè 300ml với 400 kcal", "intent": "log_meal", "slots": [{"food_name": "cơm gạo lứt muối mè"}, {"quantity": 300}, {"unit": "ml"}, {"kcal": 400}]}
+{"text": "ăn trưa 150 ml cá basa kho tộ", "intent": "log_meal", "slots": [{"food_name": "cá basa kho tộ"}, {"quantity": 150}, {"unit": "ml"}]}
+{"text": "muốn giảm cân 70kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 70}]}
+{"text": "meal cơm chiên dương châu 400 calories", "intent": "log_meal", "slots": [{"food_name": "cơm chiên dương châu"}, {"kcal": 400}]}
+{"text": "schedule tập luyện ra sao", "intent": "ask_plan", "slots": []}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "food tracking chả lá lốt 300 kcal", "intent": "log_meal", "slots": [{"food_name": "chả lá lốt"}, {"kcal": 300}]}
+{"text": "đặt mục tiêu duy trì", "intent": "set_goal", "slots": [{"goal_type": "maintain"}]}
+{"text": "đã tập skull crusher variation 5 set với 40kg", "intent": "log_workout", "slots": [{"exercise_name": "skull crusher variation"}, {"sets": 5}, {"weight": 40}, {"unit_weight": "kg"}]}
+{"text": "đã tập farmer carry 5 set với 50lb", "intent": "log_workout", "slots": [{"exercise_name": "farmer carry"}, {"sets": 5}, {"weight": 50}, {"unit_weight": "lb"}]}
+{"text": "đau lưng 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 6}]}
+{"text": "lịch tập như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "chạy bộ 30 min", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "min"}]}
+{"text": "chin up 60 min", "intent": "log_workout", "slots": [{"exercise_name": "chin up"}, {"duration": 60}, {"unit_time": "min"}]}
+{"text": "triệu chứng đau đầu gối", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "tư vấn workout", "intent": "ask_plan", "slots": []}
+{"text": "chạy bộ 20 phút", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "phút"}]}
+{"text": "uncomfortable ở lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "ăn sáng tào phớ nước đường gừng", "intent": "log_meal", "slots": [{"food_name": "tào phớ nước đường gừng"}]}
+{"text": "back pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "meal sữa chua hy lạp và quả mọng 600 calories", "intent": "log_meal", "slots": [{"food_name": "sữa chua hy lạp và quả mọng"}, {"kcal": 600}]}
+{"text": "đau back 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 6}]}
+{"text": "mục tiêu tập 5 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "đặt mục tiêu lose weight", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "gym 45 s hôm nay", "intent": "log_workout", "slots": [{"duration": 45}, {"unit_time": "s"}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "uống thịt bò hầm tiêu xanh 300bát", "intent": "log_meal", "slots": [{"food_name": "thịt bò hầm tiêu xanh"}, {"quantity": 300}, {"unit": "bát"}]}
+{"text": "muốn gain weight xuống 60kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "uncomfortable ở knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "hướng dẫn tập luyện", "intent": "ask_plan", "slots": []}
+{"text": "muốn duy trì 75kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 75}]}
+{"text": "ăn sáng mì quảng", "intent": "log_meal", "slots": [{"food_name": "mì quảng"}]}
+{"text": "hurt đầu gối khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "uống nem chua rán 150ly", "intent": "log_meal", "slots": [{"food_name": "nem chua rán"}, {"quantity": 150}, {"unit": "ly"}]}
+{"text": "muốn duy trì xuống 60kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 60}]}
+{"text": "đau shoulder mức độ 7/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 7}]}
+{"text": "kế hoạch tập gym", "intent": "ask_plan", "slots": []}
+{"text": "tập side plank variation 3x12", "intent": "log_workout", "slots": [{"exercise_name": "side plank variation"}, {"sets": 3}, {"reps": 12}]}
+{"text": "muốn duy trì xuống 60kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 60}]}
+{"text": "ăn trưa 100 ly miến xào cua", "intent": "log_meal", "slots": [{"food_name": "miến xào cua"}, {"quantity": 100}, {"unit": "ly"}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "goal gain weight 60kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "food tracking rau củ luộc thập cẩm 200 kcal", "intent": "log_meal", "slots": [{"food_name": "rau củ luộc thập cẩm"}, {"kcal": 200}]}
+{"text": "wall sit variation 30 phút", "intent": "log_workout", "slots": [{"exercise_name": "wall sit variation"}, {"duration": 30}, {"unit_time": "phút"}]}
+{"text": "tập overhead press variation 3x8", "intent": "log_workout", "slots": [{"exercise_name": "overhead press variation"}, {"sets": 3}, {"reps": 8}]}
+{"text": "hôm nay tập tricep dip variation 3 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "tricep dip variation"}, {"sets": 3}, {"reps": 15}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "ăn thịt heo luộc 200bát với 200 kcal", "intent": "log_meal", "slots": [{"food_name": "thịt heo luộc"}, {"quantity": 200}, {"unit": "bát"}, {"kcal": 200}]}
+{"text": "muốn giảm cân xuống 65kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 65}]}
+{"text": "ăn chân gà sả tắc 100ml với 600 kcal", "intent": "log_meal", "slots": [{"food_name": "chân gà sả tắc"}, {"quantity": 100}, {"unit": "ml"}, {"kcal": 600}]}
+{"text": "muốn lose weight 80kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 80}]}
+{"text": "back pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "muốn duy trì 65kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 65}]}
+{"text": "workout bicep curl variation với 40kg", "intent": "log_workout", "slots": [{"exercise_name": "bicep curl variation"}, {"weight": 40}, {"unit_weight": "kg"}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "chạy bộ 30 min", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "min"}]}
+{"text": "goal duy trì 80kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 80}]}
+{"text": "đau vai 5 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 5}]}
+{"text": "triệu chứng đau knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "ăn sáng cút lộn xào me", "intent": "log_meal", "slots": [{"food_name": "cút lộn xào me"}]}
+{"text": "uống salad ức gà 300ml", "intent": "log_meal", "slots": [{"food_name": "salad ức gà"}, {"quantity": 300}, {"unit": "ml"}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "đau lưng 6 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 6}]}
+{"text": "snack kho quẹt 300ly", "intent": "log_meal", "slots": [{"food_name": "kho quẹt"}, {"quantity": 300}, {"unit": "ly"}]}
+{"text": "chạy bộ 45 s", "intent": "log_workout", "slots": [{"duration": 45}, {"unit_time": "s"}]}
+{"text": "ăn sáng cơm hến", "intent": "log_meal", "slots": [{"food_name": "cơm hến"}]}
+{"text": "food tracking cá kèo nướng muối ớt 500 kcal", "intent": "log_meal", "slots": [{"food_name": "cá kèo nướng muối ớt"}, {"kcal": 500}]}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "muốn tăng cân xuống 60kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "ăn vịt om sấu 100bát với 400 kcal", "intent": "log_meal", "slots": [{"food_name": "vịt om sấu"}, {"quantity": 100}, {"unit": "bát"}, {"kcal": 400}]}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "ăn sáng bột chiên", "intent": "log_meal", "slots": [{"food_name": "bột chiên"}]}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "đau đầu gối 8 điểm", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 8}]}
+{"text": "ăn trưa 100 ml cải thìa xào dầu hào", "intent": "log_meal", "slots": [{"food_name": "cải thìa xào dầu hào"}, {"quantity": 100}, {"unit": "ml"}]}
+{"text": "uncomfortable ở lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đã tập military press 5 set với 70kg", "intent": "log_workout", "slots": [{"exercise_name": "military press"}, {"sets": 5}, {"weight": 70}, {"unit_weight": "kg"}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "ăn trưa 150 ml tôm rim mặn ngọt", "intent": "log_meal", "slots": [{"food_name": "tôm rim mặn ngọt"}, {"quantity": 150}, {"unit": "ml"}]}
+{"text": "gym 60 phút hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "phút"}]}
+{"text": "tập arnold press 5x8", "intent": "log_workout", "slots": [{"exercise_name": "arnold press"}, {"sets": 5}, {"reps": 8}]}
+{"text": "mục tiêu tập 3 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "gym 20 giây hôm nay", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "giây"}]}
+{"text": "workout plan cho beginner", "intent": "ask_plan", "slots": []}
+{"text": "tập 5 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "tập bicep curl 4x15", "intent": "log_workout", "slots": [{"exercise_name": "bicep curl"}, {"sets": 4}, {"reps": 15}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "mục tiêu tập 5 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 5}]}
+{"text": "goal duy trì 60kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 60}]}
+{"text": "đau lưng 4 điểm", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 4}]}
+{"text": "gym 60 s hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "s"}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "hôm nay tập hammer curl 4 set 12 reps", "intent": "log_workout", "slots": [{"exercise_name": "hammer curl"}, {"sets": 4}, {"reps": 12}]}
+{"text": "hurt lưng khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đau knee mức độ 9/10", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 9}]}
+{"text": "snack kho quẹt 150bát", "intent": "log_meal", "slots": [{"food_name": "kho quẹt"}, {"quantity": 150}, {"unit": "bát"}]}
+{"text": "đã tập rear delt fly variation 3 set với 80kg", "intent": "log_workout", "slots": [{"exercise_name": "rear delt fly variation"}, {"sets": 3}, {"weight": 80}, {"unit_weight": "kg"}]}
+{"text": "hurt vai khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "workout calf raise variation với 80lb", "intent": "log_workout", "slots": [{"exercise_name": "calf raise variation"}, {"weight": 80}, {"unit_weight": "lb"}]}
+{"text": "ăn lẩu mắm 100g với 600 kcal", "intent": "log_meal", "slots": [{"food_name": "lẩu mắm"}, {"quantity": 100}, {"unit": "g"}, {"kcal": 600}]}
+{"text": "triệu chứng đau lưng", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đau shoulder 7 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 7}]}
+{"text": "chạy bộ 20 giây", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "giây"}]}
+{"text": "chạy bộ 30 giây", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "giây"}]}
+{"text": "uống gỏi cuốn tôm thịt 250ml", "intent": "log_meal", "slots": [{"food_name": "gỏi cuốn tôm thịt"}, {"quantity": 250}, {"unit": "ml"}]}
+{"text": "gym 30 giây hôm nay", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "giây"}]}
+{"text": "tập step up variation 5x15", "intent": "log_workout", "slots": [{"exercise_name": "step up variation"}, {"sets": 5}, {"reps": 15}]}
+{"text": "tập jump squat 5x15", "intent": "log_workout", "slots": [{"exercise_name": "jump squat"}, {"sets": 5}, {"reps": 15}]}
+{"text": "muốn lose weight xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 55}]}
+{"text": "tập 4 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "đau đầu gối 7 điểm", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 7}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "hôm nay tập wall sit 4 set 8 reps", "intent": "log_workout", "slots": [{"exercise_name": "wall sit"}, {"sets": 4}, {"reps": 8}]}
+{"text": "muốn duy trì xuống 60kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 60}]}
+{"text": "workout plan cho beginner", "intent": "ask_plan", "slots": []}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "workout plan cho beginner", "intent": "ask_plan", "slots": []}
+{"text": "triệu chứng đau back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đau back mức độ 8/10", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 8}]}
+{"text": "đau lưng mức độ 7/10", "intent": "symptom_report", "slots": [{"pain_area": "back"}, {"severity": 7}]}
+{"text": "uncomfortable ở shoulder", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "hôm nay tập bench press 3 set 10 reps", "intent": "log_workout", "slots": [{"exercise_name": "bench press"}, {"sets": 3}, {"reps": 10}]}
+{"text": "shoulder pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đặt mục tiêu duy trì", "intent": "set_goal", "slots": [{"goal_type": "maintain"}]}
+{"text": "uống lẩu mắm 300g", "intent": "log_meal", "slots": [{"food_name": "lẩu mắm"}, {"quantity": 300}, {"unit": "g"}]}
+{"text": "gym 30 giây hôm nay", "intent": "log_workout", "slots": [{"duration": 30}, {"unit_time": "giây"}]}
+{"text": "hỏi về lịch tập", "intent": "ask_plan", "slots": []}
+{"text": "tập 3 buổi mỗi tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 3}]}
+{"text": "ăn trưa 100 ly canh chua cá lóc", "intent": "log_meal", "slots": [{"food_name": "canh chua cá lóc"}, {"quantity": 100}, {"unit": "ly"}]}
+{"text": "gym 60 s hôm nay", "intent": "log_workout", "slots": [{"duration": 60}, {"unit_time": "s"}]}
+{"text": "food tracking chả cá lã vọng 300 kcal", "intent": "log_meal", "slots": [{"food_name": "chả cá lã vọng"}, {"kcal": 300}]}
+{"text": "food tracking gỏi cuốn tôm thịt 500 kcal", "intent": "log_meal", "slots": [{"food_name": "gỏi cuốn tôm thịt"}, {"kcal": 500}]}
+{"text": "ăn trưa 200 ly đậu lăng hầm", "intent": "log_meal", "slots": [{"food_name": "đậu lăng hầm"}, {"quantity": 200}, {"unit": "ly"}]}
+{"text": "uống đậu phụ tứ xuyên 150ml", "intent": "log_meal", "slots": [{"food_name": "đậu phụ tứ xuyên"}, {"quantity": 150}, {"unit": "ml"}]}
+{"text": "back pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "workout jump squat variation với 40lb", "intent": "log_workout", "slots": [{"exercise_name": "jump squat variation"}, {"weight": 40}, {"unit_weight": "lb"}]}
+{"text": "triệu chứng đau back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "triệu chứng đau knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "ăn trưa 200 ly súp cua", "intent": "log_meal", "slots": [{"food_name": "súp cua"}, {"quantity": 200}, {"unit": "ly"}]}
+{"text": "muốn tăng cân xuống 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 75}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "chạy bộ 20 min", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "min"}]}
+{"text": "đau shoulder mức độ 7/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 7}]}
+{"text": "food tracking tempeh chiên 500 kcal", "intent": "log_meal", "slots": [{"food_name": "tempeh chiên"}, {"kcal": 500}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "hôm nay tập romanian deadlift variation 5 set 10 reps", "intent": "log_workout", "slots": [{"exercise_name": "romanian deadlift variation"}, {"sets": 5}, {"reps": 10}]}
+{"text": "snack bánh tôm hồ tây 300g", "intent": "log_meal", "slots": [{"food_name": "bánh tôm hồ tây"}, {"quantity": 300}, {"unit": "g"}]}
+{"text": "đặt mục tiêu giảm cân", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "muốn gain weight xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 55}]}
+{"text": "muốn gain weight 65kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 65}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "đã tập face pull variation 5 set với 40kg", "intent": "log_workout", "slots": [{"exercise_name": "face pull variation"}, {"sets": 5}, {"weight": 40}, {"unit_weight": "kg"}]}
+{"text": "hôm nay tập bicep curl variation 4 set 8 reps", "intent": "log_workout", "slots": [{"exercise_name": "bicep curl variation"}, {"sets": 4}, {"reps": 8}]}
+{"text": "ăn trưa 150 ml thịt bò xào lúc lắc", "intent": "log_meal", "slots": [{"food_name": "thịt bò xào lúc lắc"}, {"quantity": 150}, {"unit": "ml"}]}
+{"text": "knee pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "tập skull crusher 3x12", "intent": "log_workout", "slots": [{"exercise_name": "skull crusher"}, {"sets": 3}, {"reps": 12}]}
+{"text": "meal miến xào cua 400 calories", "intent": "log_meal", "slots": [{"food_name": "miến xào cua"}, {"kcal": 400}]}
+{"text": "đặt mục tiêu gain weight", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "đã tập cable row 5 set với 70kg", "intent": "log_workout", "slots": [{"exercise_name": "cable row"}, {"sets": 5}, {"weight": 70}, {"unit_weight": "kg"}]}
+{"text": "gym 45 s hôm nay", "intent": "log_workout", "slots": [{"duration": 45}, {"unit_time": "s"}]}
+{"text": "đã tập hanging leg raise 3 set với 100kg", "intent": "log_workout", "slots": [{"exercise_name": "hanging leg raise"}, {"sets": 3}, {"weight": 100}, {"unit_weight": "kg"}]}
+{"text": "food tracking kho quẹt 400 kcal", "intent": "log_meal", "slots": [{"food_name": "kho quẹt"}, {"kcal": 400}]}
+{"text": "uống đậu que xào thịt bò 150ly", "intent": "log_meal", "slots": [{"food_name": "đậu que xào thịt bò"}, {"quantity": 150}, {"unit": "ly"}]}
+{"text": "workout v sit up với 60lb", "intent": "log_workout", "slots": [{"exercise_name": "v sit up"}, {"weight": 60}, {"unit_weight": "lb"}]}
+{"text": "goal giảm cân 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 75}]}
+{"text": "hurt đầu gối khi tập", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "snack nấm xào tỏi 250g", "intent": "log_meal", "slots": [{"food_name": "nấm xào tỏi"}, {"quantity": 250}, {"unit": "g"}]}
+{"text": "đau vai mức độ 4/10", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 4}]}
+{"text": "hỏi về chế độ ăn", "intent": "ask_plan", "slots": []}
+{"text": "goal giảm cân 75kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 75}]}
+{"text": "uncomfortable ở back", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "đã tập incline curl 5 set với 50kg", "intent": "log_workout", "slots": [{"exercise_name": "incline curl"}, {"sets": 5}, {"weight": 50}, {"unit_weight": "kg"}]}
+{"text": "uncomfortable ở knee", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "ăn sáng hủ tiếu nam vang", "intent": "log_meal", "slots": [{"food_name": "hủ tiếu nam vang"}]}
+{"text": "mục tiêu tập 4 lần một tuần", "intent": "set_goal", "slots": [{"sessions_per_week": 4}]}
+{"text": "hôm nay tập push up 4 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "push up"}, {"sets": 4}, {"reps": 15}]}
+{"text": "muốn duy trì 80kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 80}]}
+{"text": "đã tập v sit up 3 set với 80kg", "intent": "log_workout", "slots": [{"exercise_name": "v sit up"}, {"sets": 3}, {"weight": 80}, {"unit_weight": "kg"}]}
+{"text": "uncomfortable ở vai", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "đau vai 5 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 5}]}
+{"text": "lịch tập như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "vai pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "hôm nay tập side lateral raise 4 set 12 reps", "intent": "log_workout", "slots": [{"exercise_name": "side lateral raise"}, {"sets": 4}, {"reps": 12}]}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "tập hollow hold 5x12", "intent": "log_workout", "slots": [{"exercise_name": "hollow hold"}, {"sets": 5}, {"reps": 12}]}
+{"text": "tư vấn menu ăn kiêng", "intent": "ask_plan", "slots": []}
+{"text": "food tracking salad ức gà 300 kcal", "intent": "log_meal", "slots": [{"food_name": "salad ức gà"}, {"kcal": 300}]}
+{"text": "ăn sáng salad bơ trứng", "intent": "log_meal", "slots": [{"food_name": "salad bơ trứng"}]}
+{"text": "snack ba khía 100bát", "intent": "log_meal", "slots": [{"food_name": "ba khía"}, {"quantity": 100}, {"unit": "bát"}]}
+{"text": "snack lòng gà xào mướp 150ly", "intent": "log_meal", "slots": [{"food_name": "lòng gà xào mướp"}, {"quantity": 150}, {"unit": "ly"}]}
+{"text": "goal duy trì 75kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 75}]}
+{"text": "ăn trưa 250 ml cá basa kho tộ", "intent": "log_meal", "slots": [{"food_name": "cá basa kho tộ"}, {"quantity": 250}, {"unit": "ml"}]}
+{"text": "đặt mục tiêu tăng cân", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "meal bánh mì ốp la 400 calories", "intent": "log_meal", "slots": [{"food_name": "bánh mì ốp la"}, {"kcal": 400}]}
+{"text": "lịch tập gym như thế nào", "intent": "ask_plan", "slots": []}
+{"text": "đau đầu gối mức độ 8/10", "intent": "symptom_report", "slots": [{"pain_area": "knee"}, {"severity": 8}]}
+{"text": "chế độ ăn cho người tập gym", "intent": "ask_plan", "slots": []}
+{"text": "tôi vừa tập incline curl variation 4x15 với 60kg", "intent": "log_workout", "slots": [{"exercise_name": "incline curl variation"}, {"sets": 4}, {"reps": 15}, {"weight": 60}, {"unit_weight": "kg"}]}
+{"text": "uống tôm rim mặn ngọt 250bát", "intent": "log_meal", "slots": [{"food_name": "tôm rim mặn ngọt"}, {"quantity": 250}, {"unit": "bát"}]}
+{"text": "muốn tăng cân 60kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "ăn trưa 300 bát sinh tố chuối whey", "intent": "log_meal", "slots": [{"food_name": "sinh tố chuối whey"}, {"quantity": 300}, {"unit": "bát"}]}
+{"text": "hôm nay tập incline curl variation 5 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "incline curl variation"}, {"sets": 5}, {"reps": 15}]}
+{"text": "đặt mục tiêu giảm cân", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}]}
+{"text": "goal giảm cân 65kg", "intent": "set_goal", "slots": [{"goal_type": "weight_loss"}, {"target_weight": 65}]}
+{"text": "đau shoulder 8 điểm", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}, {"severity": 8}]}
+{"text": "hôm nay tập side lateral raise variation 4 set 15 reps", "intent": "log_workout", "slots": [{"exercise_name": "side lateral raise variation"}, {"sets": 4}, {"reps": 15}]}
+{"text": "muốn duy trì xuống 55kg", "intent": "set_goal", "slots": [{"goal_type": "maintain"}, {"target_weight": 55}]}
+{"text": "triệu chứng đau đầu gối", "intent": "symptom_report", "slots": [{"pain_area": "knee"}]}
+{"text": "uncomfortable ở vai", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "đặt mục tiêu duy trì", "intent": "set_goal", "slots": [{"goal_type": "maintain"}]}
+{"text": "tôi vừa tập pull up 3x8 với 50kg", "intent": "log_workout", "slots": [{"exercise_name": "pull up"}, {"sets": 3}, {"reps": 8}, {"weight": 50}, {"unit_weight": "kg"}]}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "uống bánh khọt 300bát", "intent": "log_meal", "slots": [{"food_name": "bánh khọt"}, {"quantity": 300}, {"unit": "bát"}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "muốn gain weight 60kg trong 3 tháng", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}, {"target_weight": 60}]}
+{"text": "plan workout cho người mới", "intent": "ask_plan", "slots": []}
+{"text": "tư vấn thực đơn giảm cân", "intent": "ask_plan", "slots": []}
+{"text": "hurt shoulder khi tập", "intent": "symptom_report", "slots": [{"pain_area": "shoulder"}]}
+{"text": "đặt mục tiêu tăng cân", "intent": "set_goal", "slots": [{"goal_type": "weight_gain"}]}
+{"text": "ăn trưa 100 g bánh mì ốp la", "intent": "log_meal", "slots": [{"food_name": "bánh mì ốp la"}, {"quantity": 100}, {"unit": "g"}]}
+{"text": "lưng pain sau khi tập", "intent": "symptom_report", "slots": [{"pain_area": "back"}]}
+{"text": "plan tăng cân", "intent": "ask_plan", "slots": []}
+{"text": "uống cháo yến mạch 250ly", "intent": "log_meal", "slots": [{"food_name": "cháo yến mạch"}, {"quantity": 250}, {"unit": "ly"}]}
+{"text": "chạy bộ 20 giây", "intent": "log_workout", "slots": [{"duration": 20}, {"unit_time": "giây"}]}
+{"text": "food tracking tempeh chiên 500 kcal", "intent": "log_meal", "slots": [{"food_name": "tempeh chiên"}, {"kcal": 500}]}

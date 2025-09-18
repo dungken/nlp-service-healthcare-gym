@@ -1,0 +1,294 @@
+@startuml Vietnamese NLU Service Class Diagram
+!theme plain
+skinparam backgroundColor #FFFFFF
+skinparam class {
+    BackgroundColor #E8F4FD
+    BorderColor #1E88E5
+    ArrowColor #1565C0
+}
+skinparam package {
+    BackgroundColor #F3E5F5
+    BorderColor #7B1FA2
+}
+
+title Vietnamese NLU Service - Class Diagram
+
+package "API Layer" {
+    class "FastAPI App" as App {
+        +app: FastAPI
+        +lifespan(): AsyncContextManager
+        +nlu_service: NLUService
+        --
+        +parse_text(request: TextRequest): NLUResponse
+        +parse_batch(request: BatchTextRequest): BatchNLUResponse
+        +health_check(): HealthResponse
+        +get_metrics(): MetricsResponse
+        +clear_caches(): dict
+    }
+
+    class TextRequest {
+        +text: str
+        --
+        +validate_text(cls, v): str
+    }
+
+    class BatchTextRequest {
+        +texts: List[str]
+        --
+        +validate_texts(cls, v): List[str]
+    }
+
+    class NLUResponse {
+        +intent: str
+        +slots: List[Dict[str, Any]]
+        +confidence: float
+        +processing_time_ms: float
+    }
+
+    class BatchNLUResponse {
+        +results: List[NLUResponse]
+        +total_processing_time_ms: float
+        +batch_size: int
+    }
+}
+
+package "Core Services" {
+    class NLUService {
+        +logger: Logger
+        +intent_classifier: IntentClassifier
+        +slot_extractor: SlotExtractor
+        +is_initialized: bool
+        --
+        +initialize(): async
+        +process_single(text: str): Dict[str, Any]
+        +process_batch(texts: List[str]): Dict[str, Any]
+        +get_health_status(): Dict[str, Any]
+        +clear_caches(): async
+        +cleanup(): async
+        --
+        -_load_or_train_model(): async
+        -_train_new_model(): async
+        -_check_initialized(): None
+    }
+
+    class PerformanceMonitor {
+        +start_time: float
+        +requests_total: int
+        +requests_successful: int
+        +requests_failed: int
+        +total_processing_time: float
+        +intent_distribution: Dict[str, int]
+        --
+        +record_request(processing_time: float, intent: str, success: bool): None
+        +get_metrics(): Dict[str, Any]
+    }
+}
+
+package "Intent Classification" {
+    class IntentClassifier {
+        +logger: Logger
+        +preprocessor: VietnamesePreprocessor
+        +pipeline: Pipeline
+        +label_encoder: LabelEncoder
+        +enable_caching: bool
+        +training_metrics: Dict
+        +intent_labels: List[str]
+        --
+        +train(data_path: Path): Dict
+        +predict(text: str): Tuple[str, float]
+        +predict_batch(texts: List[str]): List[Tuple[str, float]]
+        +save_model(filepath: Path): None
+        +load_model(filepath: Path): None
+        +clear_cache(): None
+        +get_cache_stats(): Dict
+        --
+        -_load_jsonl_data(filepath: Path): Tuple[List[str], List[str]]
+        -_create_pipeline(): Pipeline
+    }
+
+    class VietnamesePreprocessor {
+        +logger: Logger
+        +stopwords: Set[str]
+        +exercise_synonyms: Dict[str, List[str]]
+        +food_synonyms: Dict[str, List[str]]
+        --
+        +normalize_unicode(text: str): str
+        +expand_synonyms(text: str): str
+        +clean_text(text: str): str
+        +remove_stopwords(text: str): str
+        +preprocess(text: str, remove_stopwords: bool): str
+    }
+}
+
+package "Slot Extraction" {
+    class SlotExtractor {
+        +logger: Logger
+        +enable_caching: bool
+        +exercise_lookup: Set[str]
+        +meal_lookup: Set[str]
+        +patterns: List[SlotPattern]
+        --
+        +extract_slots(text: str, intent: str): Dict[str, Any]
+        +clear_cache(): None
+        +get_stats(): Dict[str, Any]
+        --
+        -_load_data(): None
+        -_add_common_terms(): None
+        -_setup_patterns(): None
+        -_fuzzy_lookup(text: str, lookup_set: Set[str]): Optional[str]
+        -_extract_pattern_slots(text: str, intent_patterns: List[str]): Dict[str, Any]
+        -_extract_named_entities(text: str, intent: str): Dict[str, Any]
+        -_extract_goal_type(text: str): Dict[str, Any]
+    }
+
+    class SlotPattern {
+        +name: str
+        +pattern: re.Pattern
+        +validator: Optional[Callable]
+        +normalizer: Optional[Callable]
+    }
+
+    class SlotValidator {
+        --
+        +validate_positive_number(value: float, max_value: float): bool {static}
+        +validate_integer_range(value: int, min_val: int, max_val: int): bool {static}
+        +validate_weight(value: float): bool {static}
+        +validate_duration(value: int): bool {static}
+        +validate_quantity(value: float): bool {static}
+        +validate_kcal(value: int): bool {static}
+        +validate_severity(value: int): bool {static}
+        +validate_sessions_per_week(value: int): bool {static}
+    }
+
+    class SlotNormalizer {
+        +UNIT_MAPPINGS: Dict[str, Dict[str, str]] {static}
+        --
+        +normalize_unit(unit: str, unit_type: str): str {static}
+        +normalize_weight_unit(unit: str): str {static}
+        +normalize_time_unit(unit: str): str {static}
+        +normalize_food_unit(unit: str): str {static}
+        +normalize_pain_area(area: str): str {static}
+    }
+}
+
+package "Configuration" {
+    class Settings {
+        +app_name: str
+        +app_version: str
+        +debug: bool
+        +host: str
+        +port: int
+        +log_level: str
+        +log_format: str
+        +enable_caching: bool
+        +cache_max_size: int
+        +tfidf_max_features: int
+        +tfidf_ngram_min: int
+        +tfidf_ngram_max: int
+        +test_size: float
+        +random_state: int
+        +batch_max_size: int
+        +cors_origins: List[str]
+        +cors_credentials: bool
+        --Various validation limits--
+        +max_weight: float
+        +max_duration: int
+        +max_quantity: float
+        +max_kcal: int
+        +max_severity: int
+        +max_sessions_per_week: int
+        +fuzzy_matching_threshold: float
+    }
+
+    class Paths {
+        +BASE_DIR: Path {static}
+        +DATA_DIR: Path {static}
+        +ML_DIR: Path {static}
+        +LOGS_DIR: Path {static}
+        +CONFIG_DIR: Path {static}
+        +TRAINING_DATA: Path {static}
+        +EXERCISE_DATA: Path {static}
+        +MEAL_DATA: Path {static}
+        +INTENT_MODEL: Path {static}
+    }
+}
+
+package "Exceptions" {
+    class NLUBaseException {
+        +message: str
+        +details: Dict[str, Any]
+    }
+
+    class ModelNotLoadedException {
+    }
+
+    class InvalidInputException {
+    }
+
+    class ProcessingException {
+    }
+
+    class ModelTrainingException {
+    }
+
+    class SlotExtractionException {
+    }
+
+    class IntentClassificationException {
+    }
+
+    class DataLoadException {
+    }
+}
+
+' Relationships
+App --> NLUService : uses
+App --> TextRequest : validates
+App --> BatchTextRequest : validates
+App --> NLUResponse : returns
+App --> BatchNLUResponse : returns
+
+NLUService --> IntentClassifier : uses
+NLUService --> SlotExtractor : uses
+NLUService --> PerformanceMonitor : uses
+NLUService --> Settings : configures
+
+IntentClassifier --> VietnamesePreprocessor : uses
+IntentClassifier --> Settings : configures
+
+SlotExtractor --> SlotPattern : contains
+SlotExtractor --> SlotValidator : uses
+SlotExtractor --> SlotNormalizer : uses
+SlotExtractor --> Settings : configures
+
+Settings --> Paths : defines
+
+' Exception hierarchy
+NLUBaseException <|-- ModelNotLoadedException
+NLUBaseException <|-- InvalidInputException
+NLUBaseException <|-- ProcessingException
+NLUBaseException <|-- ModelTrainingException
+NLUBaseException <|-- SlotExtractionException
+NLUBaseException <|-- IntentClassificationException
+NLUBaseException <|-- DataLoadException
+
+note right of NLUService
+    Main orchestrator that coordinates
+    intent classification and slot extraction
+    with comprehensive error handling
+    and performance monitoring.
+end note
+
+note right of IntentClassifier
+    TF-IDF + LogisticRegression pipeline
+    with Vietnamese text preprocessing
+    and caching for performance.
+end note
+
+note right of SlotExtractor
+    Regex-based pattern matching with
+    validation, normalization, and
+    fuzzy Vietnamese name matching.
+end note
+
+@enduml

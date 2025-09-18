@@ -1,0 +1,32 @@
+2025-09-18 15:35:05,818 - __main__ - INFO - clean_nlu_service.py:169 - Initializing NLU Service...
+2025-09-18 15:35:05,823 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:167 - Loaded 112 exercises and 118 foods
+2025-09-18 15:35:05,826 - core.intent_classifier_clean - ERROR - intent_classifier_clean.py:356 - Failed to load model: 'pipeline'
+2025-09-18 15:35:05,826 - __main__ - WARNING - clean_nlu_service.py:194 - Failed to load model: Failed to load model: 'pipeline'. Training new model...
+2025-09-18 15:35:05,828 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:158 - Loaded 500 training samples from /home/dungken/Desktop/Workspace/utc2/nlp-service-utc2/data/nlu_train.jsonl
+2025-09-18 15:35:05,969 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:240 - Training completed in 0.14s - Accuracy: 1.000 - CV: 1.000 ± 0.000
+2025-09-18 15:35:05,973 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:331 - Model saved to /home/dungken/Desktop/Workspace/utc2/nlp-service-utc2/ml/nlu/intent_model.pkl
+2025-09-18 15:35:05,973 - __main__ - INFO - clean_nlu_service.py:208 - New model trained and saved - Accuracy: 1.000
+2025-09-18 15:35:05,973 - __main__ - INFO - clean_nlu_service.py:179 - NLU Service initialized successfully
+2025-09-18 15:35:05,974 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:363 - Prediction cache cleared
+2025-09-18 15:35:05,974 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:448 - Slot extraction cache cleared
+2025-09-18 15:35:05,974 - __main__ - INFO - clean_nlu_service.py:326 - All caches cleared
+2025-09-18 15:35:05,974 - __main__ - INFO - clean_nlu_service.py:331 - NLU Service cleanup completed
+2025-09-18 15:37:47,931 - __main__ - INFO - clean_nlu_service.py:171 - Initializing NLU Service...
+2025-09-18 15:37:47,937 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:167 - Loaded 112 exercises and 118 foods
+2025-09-18 15:37:47,940 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:353 - Model loaded from /home/dungken/Desktop/Workspace/utc2/nlp-service-utc2/ml/nlu/intent_model.pkl
+2025-09-18 15:37:47,940 - __main__ - INFO - clean_nlu_service.py:194 - Loaded existing intent model
+2025-09-18 15:37:47,940 - __main__ - INFO - clean_nlu_service.py:181 - NLU Service initialized successfully
+2025-09-18 15:37:47,940 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:363 - Prediction cache cleared
+2025-09-18 15:37:47,940 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:448 - Slot extraction cache cleared
+2025-09-18 15:37:47,940 - __main__ - INFO - clean_nlu_service.py:328 - All caches cleared
+2025-09-18 15:37:47,941 - __main__ - INFO - clean_nlu_service.py:333 - NLU Service cleanup completed
+2025-09-18 15:40:50,922 - api.clean_nlu_service - INFO - clean_nlu_service.py:171 - Initializing NLU Service...
+2025-09-18 15:40:50,927 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:167 - Loaded 112 exercises and 118 foods
+2025-09-18 15:40:50,930 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:353 - Model loaded from /home/dungken/Desktop/Workspace/utc2/nlp-service-utc2/ml/nlu/intent_model.pkl
+2025-09-18 15:40:50,930 - api.clean_nlu_service - INFO - clean_nlu_service.py:194 - Loaded existing intent model
+2025-09-18 15:40:50,930 - api.clean_nlu_service - INFO - clean_nlu_service.py:181 - NLU Service initialized successfully
+2025-09-18 16:14:00,972 - api.clean_nlu_service - INFO - clean_nlu_service.py:171 - Initializing NLU Service...
+2025-09-18 16:14:00,977 - core.slot_extractor_clean - INFO - slot_extractor_clean.py:167 - Loaded 112 exercises and 118 foods
+2025-09-18 16:14:00,980 - core.intent_classifier_clean - INFO - intent_classifier_clean.py:353 - Model loaded from /home/dungken/Desktop/Workspace/utc2/nlp-service-utc2/ml/nlu/intent_model.pkl
+2025-09-18 16:14:00,980 - api.clean_nlu_service - INFO - clean_nlu_service.py:194 - Loaded existing intent model
+2025-09-18 16:14:00,980 - api.clean_nlu_service - INFO - clean_nlu_service.py:181 - NLU Service initialized successfully
